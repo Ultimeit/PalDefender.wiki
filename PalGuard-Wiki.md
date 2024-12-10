@@ -1,6 +1,5 @@
 #### English / 简体中文
 
-## Foreword
 The Wiki is currently under construction and therefor incomplete. We would appreciate if you contribute or point out mistakes, so the Wiki slowly and steady fills up.
 
 ## How can I report crashes or bugs?
