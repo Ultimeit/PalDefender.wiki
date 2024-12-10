@@ -1,5 +1,3 @@
-# PalGuard Wiki
-
 #### English / 简体中文
 
 ## Foreword
